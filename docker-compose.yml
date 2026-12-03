@@ -239,7 +239,7 @@ services:
     networks: [observability]
 
   grafana:
-    image: grafana/grafana:13.3.1
+    image: grafana/grafana:13.3.2
     restart: unless-stopped
     environment:
       GOMEMLIMIT: 150MiB
